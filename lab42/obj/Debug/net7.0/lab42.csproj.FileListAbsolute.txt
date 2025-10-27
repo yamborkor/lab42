@@ -1,0 +1,14 @@
+D:\4\lab42\lab42\bin\Debug\net7.0\lab42.exe
+D:\4\lab42\lab42\bin\Debug\net7.0\lab42.deps.json
+D:\4\lab42\lab42\bin\Debug\net7.0\lab42.runtimeconfig.json
+D:\4\lab42\lab42\bin\Debug\net7.0\lab42.dll
+D:\4\lab42\lab42\bin\Debug\net7.0\lab42.pdb
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.GeneratedMSBuildEditorConfig.editorconfig
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.AssemblyInfoInputs.cache
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.AssemblyInfo.cs
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.csproj.CoreCompileInputs.cache
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.dll
+D:\4\lab42\lab42\obj\Debug\net7.0\refint\lab42.dll
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.pdb
+D:\4\lab42\lab42\obj\Debug\net7.0\lab42.genruntimeconfig.cache
+D:\4\lab42\lab42\obj\Debug\net7.0\ref\lab42.dll
